@@ -1,0 +1,31 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.dbmdl
+*.pdb
+*.log
+
+# Visual Studio
+.vs/
+.vscode/
+
+# Entity Framework
+Migrations/
+
+# Angular
+node_modules/
+dist/
+.angular/
+.env
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Secrets
+appsettings.json
+appsettings.*.json
